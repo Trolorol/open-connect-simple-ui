@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Simple VPN GUI icon">
+  <rect width="128" height="128" rx="24" fill="#1f6feb"/>
+  <path d="M64 16c-15 0-27 12-27 27v12h-8c-4 0-8 4-8 8v44c0 4 4 8 8 8h70c4 0 8-4 8-8V63c0-4-4-8-8-8h-8V43c0-15-12-27-27-27zm0 12c8 0 15 7 15 15v12H49V43c0-8 7-15 15-15zm-16 39h32v24H48V67z" fill="#ffffff"/>
+  <circle cx="64" cy="79" r="8" fill="#dbeafe"/>
+</svg>

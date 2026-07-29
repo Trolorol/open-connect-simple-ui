@@ -1,0 +1,10 @@
+/home/jcalapez/Documents/Outros/custom-vpn/target/release/deps/log-60c0e3ba5312cc77.d: /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/lib.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/macros.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/serde.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/__private_api.rs
+
+/home/jcalapez/Documents/Outros/custom-vpn/target/release/deps/liblog-60c0e3ba5312cc77.rlib: /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/lib.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/macros.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/serde.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/__private_api.rs
+
+/home/jcalapez/Documents/Outros/custom-vpn/target/release/deps/liblog-60c0e3ba5312cc77.rmeta: /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/lib.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/macros.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/serde.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/__private_api.rs
+
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/lib.rs:
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/macros.rs:
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/serde.rs:
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/src/__private_api.rs:

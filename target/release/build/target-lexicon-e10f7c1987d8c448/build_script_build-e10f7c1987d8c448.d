@@ -1,0 +1,8 @@
+/home/jcalapez/Documents/Outros/custom-vpn/target/release/build/target-lexicon-e10f7c1987d8c448/build_script_build-e10f7c1987d8c448.d: /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.2/build.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.2/src/data_model.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.2/src/triple.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.2/src/targets.rs
+
+/home/jcalapez/Documents/Outros/custom-vpn/target/release/build/target-lexicon-e10f7c1987d8c448/build_script_build-e10f7c1987d8c448: /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.2/build.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.2/src/data_model.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.2/src/triple.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.2/src/targets.rs
+
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.2/build.rs:
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.2/src/data_model.rs:
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.2/src/triple.rs:
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.2/src/targets.rs:

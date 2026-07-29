@@ -1,0 +1,10 @@
+/home/jcalapez/Documents/Outros/custom-vpn/target/release/deps/endi-b6101e215f0d917c.d: /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/lib.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/endian.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/io.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/../README.md
+
+/home/jcalapez/Documents/Outros/custom-vpn/target/release/deps/libendi-b6101e215f0d917c.rlib: /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/lib.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/endian.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/io.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/../README.md
+
+/home/jcalapez/Documents/Outros/custom-vpn/target/release/deps/libendi-b6101e215f0d917c.rmeta: /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/lib.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/endian.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/io.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/../README.md
+
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/lib.rs:
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/endian.rs:
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/io.rs:
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/endi-1.1.1/src/../README.md:

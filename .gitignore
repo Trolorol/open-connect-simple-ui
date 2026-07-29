@@ -1,0 +1,5 @@
+/target/*
+!/target/release/
+!/target/release/open-connect-simple-ui
+dist/
+.tool-versions

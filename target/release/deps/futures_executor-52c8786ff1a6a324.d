@@ -1,0 +1,9 @@
+/home/jcalapez/Documents/Outros/custom-vpn/target/release/deps/futures_executor-52c8786ff1a6a324.d: /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/futures-executor-0.3.33/src/lib.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/futures-executor-0.3.33/src/local_pool.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/futures-executor-0.3.33/src/enter.rs
+
+/home/jcalapez/Documents/Outros/custom-vpn/target/release/deps/libfutures_executor-52c8786ff1a6a324.rlib: /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/futures-executor-0.3.33/src/lib.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/futures-executor-0.3.33/src/local_pool.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/futures-executor-0.3.33/src/enter.rs
+
+/home/jcalapez/Documents/Outros/custom-vpn/target/release/deps/libfutures_executor-52c8786ff1a6a324.rmeta: /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/futures-executor-0.3.33/src/lib.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/futures-executor-0.3.33/src/local_pool.rs /home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/futures-executor-0.3.33/src/enter.rs
+
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/futures-executor-0.3.33/src/lib.rs:
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/futures-executor-0.3.33/src/local_pool.rs:
+/home/jcalapez/.asdf/installs/rust/1.97.1/registry/src/index.crates.io-1949cf8c6b5b557f/futures-executor-0.3.33/src/enter.rs:

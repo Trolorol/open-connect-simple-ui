@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Simple VPN connection helper
+Comment=Native VPN wrapper for gpclient
+Exec=/home/jcalapez/.local/bin/open-connect-simple-ui
+Icon=open-connect-simple-ui
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true
+Keywords=vpn;globalprotect;gpclient;
