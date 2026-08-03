@@ -28,6 +28,37 @@ PREFIX=/usr/local bash ./install-release.sh
 
 If you prefer to install manually, see [docs/INSTALL.md](docs/INSTALL.md).
 
+## Runtime dependencies (Linux)
+
+This app depends on an external GlobalProtect-compatible CLI stack. On Ubuntu/Debian, install:
+
+```bash
+sudo apt install globalprotect-openconnect
+```
+
+This package provides the expected binaries and helper scripts used by this app:
+
+- `gpclient`
+- `gpauth`
+- `/usr/libexec/gpclient/hipreport.sh`
+- `/usr/libexec/gpclient/vpnc-script`
+
+Check your environment quickly:
+
+```bash
+command -v gpclient gpauth
+gpclient --version
+gpauth --version
+ls -la /usr/libexec/gpclient
+```
+
+If you previously installed `network-manager-gpclient`, remove it to avoid mixed implementations:
+
+```bash
+sudo apt remove --purge network-manager-gpclient network-manager-gpclient-gnome
+sudo apt install globalprotect-openconnect
+```
+
 ## For developers
 
 If you want to build the app from source, follow the steps in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
